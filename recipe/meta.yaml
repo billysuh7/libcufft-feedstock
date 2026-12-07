@@ -1,5 +1,5 @@
 {% set name = "libcufft" %}
-{% set version = "12.5.0.14" %}
+{% set version = "12.5.0.65" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -13,10 +13,10 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "a1d046fc32fec7c2484baad25b22252b0fff770cd698968bd826da51c22a0a01" %}  # [linux64]
-{% set sha256 = "583d0768db8329ec4b7dd8a5213ab14646baa9663b52617f6dcb8e90fc2cf6c3" %}  # [aarch64]
-{% set sha256 = "b4d06d735b8565f9eb1c5ff156078e8c240eb025a158f951a99cc0cc04712f3b" %}  # [win64]
-{% set sha256 = "96d6b5496e3a1ed692f079338ef4c5f393f4652cce72088b8e5ea2beebfcdc32" %}  # [win and arm64]
+{% set sha256 = "62ae0032784ab7f9288269ad6816952660c1ebd4374191df7286e0d20277efa4" %}  # [linux64]
+{% set sha256 = "c04fe9d3b8f69e350c8312f49ddf113e256420a0c21ceb42bb31217d45b8a905" %}  # [aarch64]
+{% set sha256 = "473c90ed27ae6602731632e68074c5ed46c45bdc714fb8636686d0385e69f5f9" %}  # [win64]
+{% set sha256 = "e18818ee10d35569611db754046684cad79e90aa324e4ab4388df66962299a32" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}-split
